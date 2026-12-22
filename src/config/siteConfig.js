@@ -30,8 +30,8 @@ export const siteConfig = reactive({
     title: 'Precisando proteger os seus direitos?',
     highlight: 'seus direitos',
     subtitle: 'Atuação em Direito do Trabalho, Família, Civil, Penal e Saúde, com ética, transparência e orientação clara. Atendimento em Itanhaém e região da Baixada Santista.',
-    video: '/IMG-VIDEOS/Teste.mp4', // CONFIRMAR: trocar pelo vídeo do escritório
-    backgroundImage: '/media/BannerOf.png', // CONFIRMAR: trocar pela imagem do novo site
+    video: '/IMG-VIDEOS/Teste.mp4', 
+    backgroundImage: '/media/BannerOf.png', 
     highlights: [
       'Trabalho, Família, Civil, Penal e Saúde',
       'Ética, transparência e linguagem clara',

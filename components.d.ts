@@ -8,6 +8,7 @@ export {}
 /* prettier-ignore */
 declare module 'vue' {
   export interface GlobalComponents {
+    AccessibilityMenu: typeof import('./src/components/AccessibilityMenu.vue')['default']
     AreaPage: typeof import('./src/components/AreaPage.vue')['default']
     AudienceSection: typeof import('./src/components/AudienceSection.vue')['default']
     BlogIndexPage: typeof import('./src/components/BlogIndexPage.vue')['default']
