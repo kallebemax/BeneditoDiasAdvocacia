@@ -18,7 +18,7 @@ export const siteConfig = reactive({
   theme: {
     primary: '#92725D',
     primaryDark: '#050E1F',
-    secondary: '#2F7FD8',
+    secondary: '#4a5562',
     accent: '#C9CED6',
     surface: '#FFFFFF',
     surfaceSoft: '#F2F5F9',
@@ -31,8 +31,7 @@ export const siteConfig = reactive({
     highlight: 'seus direitos',
     subtitle: 'Atuação em Direito do Trabalho, Família, Civil, Penal e Saúde, com ética, transparência e orientação clara. Atendimento em Itanhaém e região da Baixada Santista.',
     video: '/IMG-VIDEOS/Teste.mp4', // CONFIRMAR: trocar pelo vídeo do escritório
-    backgroundImage: '/media/Banner3.png', // CONFIRMAR: trocar pela imagem do novo site
-    ctaLabel: 'Fale com o advogado agora',
+    backgroundImage: '/media/BannerOf.png', // CONFIRMAR: trocar pela imagem do novo site
     highlights: [
       'Trabalho, Família, Civil, Penal e Saúde',
       'Ética, transparência e linguagem clara',
@@ -1029,6 +1028,8 @@ export const siteConfig = reactive({
       instagram: '', // CONFIRMAR
       linkedin: '',
     },
+
+   
   ],
 
   // Adicione apenas depoimentos reais e autorizados.
