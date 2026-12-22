@@ -1041,7 +1041,7 @@ export const siteConfig = reactive({
     // Endereço público do site (https://www.seudominio.com.br), sem barra no final.
     // Necessário para a imagem de compartilhamento, canonical e sitemap.xml.
     siteUrl: '', // CONFIRMAR: domínio do novo cliente
-    ogImage: '/og-image.jpg', // CONFIRMAR: trocar pela imagem de compartilhamento do novo cliente
+    ogImage: '/og.png', // CONFIRMAR: trocar pela imagem de compartilhamento do novo cliente
     ogImageAlt: 'Benedito Ribeiro Dias Advocacia · Trabalho, Família, Civil, Penal e Saúde',
   },
 
