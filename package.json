@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "BeneditoDiasAdvocacia",
+=======
+"name": "BeneditoDiasAdvocacia",
+>>>>>>> 05a2ee7 (aa)
   "private": true,
   "type": "module",
   "version": "0.0.0",
